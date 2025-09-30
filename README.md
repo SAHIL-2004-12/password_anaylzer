@@ -40,5 +40,5 @@ It checks against **common weak passwords**, evaluates multiple security factors
 ## 🚀 Installation & Usage
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/password-strength-analyzer.git
+   git clone https://github.com/SAHIL-2004-12/password_anaylzer.git
    cd password-strength-analyzer
